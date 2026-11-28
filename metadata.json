@@ -1,0 +1,6 @@
+{
+  "name": "StudyFlow AI",
+  "description": "AI-powered college study assistant that converts lecture notes into concise summaries, interactive flashcards, and graded quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
